@@ -2,7 +2,7 @@
 
 **Zero-Chat Generative Modular Synthesizer & 16-Step Hardware Groovebox Powered by OpenUI Lang 1.0 + Real-Time Web Audio DSP**
 
-**Live Interactive Studio:** [https://wallysondevs.github.io/openui-synthrack/](https://wallysondevs.github.io/openui-synthrack/) · **1080p Live Audio Demo Video:** [Watch Showcase MP4](https://github.com/Wallysondevs/openui-synthrack/releases/tag/v1.0.0)
+**Live Interactive Studio:** [https://openui-synthrack.wallyson.cyou/](https://openui-synthrack.wallyson.cyou/) · **1080p Live Audio Demo Video:** [Watch Showcase MP4](https://github.com/Wallysondevs/openui-synthrack/releases/tag/v1.0.0)
 
 Built for the **OpenUI "Burn the Chat" Buildathon — Track 03: Wildcard ("Playing with Fire")**.
 
